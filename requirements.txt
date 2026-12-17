@@ -1,0 +1,15 @@
+fastapi>=0.115.0
+uvicorn>=0.34.0
+requests>=2.32.0
+beautifulsoup4>=4.13.0
+chromadb>=1.0.0
+langchain-text-splitters>=1.0.0
+google-genai>=1.0.0
+python-dotenv>=1.0.0
+livekit-api>=2.0.0
+livekit-agents>=1.9.0
+livekit-plugins-tavus>=1.9.0
+livekit-plugins-simli>=1.9.0
+livekit-plugins-bey>=1.9.0
+livekit-plugins-google>=1.9.0
+livekit-plugins-openai>=1.9.0

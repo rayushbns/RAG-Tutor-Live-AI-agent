@@ -1,0 +1,43 @@
+# Environment variables & API keys (VERY IMPORTANT)
+.env
+.env.local
+*.env
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Vector databases & local embeddings storage
+chroma_db/
+faiss_index/
+qdrant_storage/
+*.sqlite3
+*.db
+
+# Uploaded documents / raw knowledge base data (optional - keep if you want sample data on GitHub)
+# data/
+# uploads/
+# *.pdf
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE & Editor settings
+.vscode/
+.idea/
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

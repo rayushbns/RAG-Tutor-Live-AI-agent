@@ -1,0 +1,151 @@
+{
+  "updated_at": "2026-12-15 04:47:58",
+  "total_pages": 13,
+  "total_chunks": 637,
+  "pages": [
+    {
+      "url": "https://docs.langchain.com/oss/python/langgraph/agentic-rag",
+      "html_url": "https://docs.langchain.com/oss/python/langgraph/agentic-rag",
+      "title": "Build a custom RAG agent with LangGraph",
+      "topic": "agentic_rag",
+      "char_count": 23117,
+      "chunk_count": 40,
+      "scrape_method": "markdown",
+      "scraped_at": "2026-12-15 04:47:18",
+      "summary": "Build a custom RAG agent with LangGraph Build a custom retrieval agent with LangGraph that decides when to search a vector store or respond directly. Build a retrieval(https://docs.langchain.com/oss/python/deepagents/ret"
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/langchain/multi-agent/router-knowledge-base",
+      "html_url": "https://docs.langchain.com/oss/python/langchain/multi-agent/router-knowledge-base",
+      "title": "Build a multi-source knowledge base with routing",
+      "topic": "agentic_rag",
+      "char_count": 38619,
+      "chunk_count": 65,
+      "scrape_method": "markdown",
+      "scraped_at": "2026-12-15 04:47:10",
+      "summary": "Build a multi-source knowledge base with routing Overview The router pattern is a multi-agent(https://docs.langchain.com/oss/python/langchain/multi-agent.md) architecture where a routing step classifies input and directs"
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/langchain/knowledge-base",
+      "html_url": "https://docs.langchain.com/oss/python/langchain/knowledge-base",
+      "title": "Build a semantic search engine with LangChain",
+      "topic": "semantic_search",
+      "char_count": 34721,
+      "chunk_count": 59,
+      "scrape_method": "markdown",
+      "scraped_at": "2026-12-15 04:46:39",
+      "summary": "Build a semantic search engine with LangChain Overview Build a semantic search engine over a PDF with LangChain embeddings(https://docs.langchain.com/oss/python/integrations/embeddings.md) and vector stores(https://docs."
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/langchain/chunking",
+      "html_url": "https://docs.langchain.com/oss/python/langchain/chunking",
+      "title": "Chunk documents for retrieval",
+      "topic": "chunking",
+      "char_count": 11181,
+      "chunk_count": 17,
+      "scrape_method": "markdown",
+      "scraped_at": "2026-12-15 04:46:48",
+      "summary": "Chunk documents for retrieval Choose a chunking strategy for RAG in LangChain, including recursive and token-based splitting, structure-aware and semantic chunking, small-to-big retrieval, and chunk metadata. Chunking sp"
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/integrations/document_loaders/index",
+      "html_url": "https://docs.langchain.com/oss/python/integrations/document_loaders",
+      "title": "Document loader integrations",
+      "topic": "loaders",
+      "char_count": 31316,
+      "chunk_count": 46,
+      "scrape_method": "markdown",
+      "scraped_at": "2026-12-15 04:47:47",
+      "summary": "Document loader integrations Integrate with document loaders using LangChain Python. Document loaders provide a standard interface for reading data from different sources (such as Slack, Notion, or Google Drive) into Lan"
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/integrations/embeddings/index",
+      "html_url": "https://docs.langchain.com/oss/python/integrations/embeddings",
+      "title": "Embedding model integrations",
+      "topic": "embeddings",
+      "char_count": 27175,
+      "chunk_count": 45,
+      "scrape_method": "markdown",
+      "scraped_at": "2026-12-15 04:47:32",
+      "summary": "Embedding model integrations Integrate with embedding models using LangChain Python. Overview !NOTE This overview covers text-based embedding models. LangChain does not currently support multimodal embeddings. See top em"
+    },
+    {
+      "url": "https://docs.langchain.com/langsmith/evaluate-rag-tutorial",
+      "html_url": "https://docs.langchain.com/langsmith/evaluate-rag-tutorial",
+      "title": "Evaluate a RAG application",
+      "topic": "evaluation",
+      "char_count": 53512,
+      "chunk_count": 95,
+      "scrape_method": "markdown",
+      "scraped_at": "2026-12-15 04:47:58",
+      "summary": "Evaluate a RAG application Retrieval Augmented Generation (RAG) is a technique that enhances Large Language Models (LLMs) by providing them with relevant external knowledge. It has become one of the most widely used appr"
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/langchain/retrieval-optimization",
+      "html_url": "https://docs.langchain.com/oss/python/langchain/retrieval-optimization",
+      "title": "Improve retrieval quality",
+      "topic": "optimization",
+      "char_count": 13152,
+      "chunk_count": 21,
+      "scrape_method": "markdown",
+      "scraped_at": "2026-12-15 04:46:55",
+      "summary": "Improve retrieval quality Improve RAG retrieval quality in LangChain with metadata filtering, query transformation, hybrid search, maximal marginal relevance, and reranking. Retrieval quality sets the ceiling for a RAG(h"
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/deepagents/retrieval",
+      "html_url": "https://docs.langchain.com/oss/python/deepagents/retrieval",
+      "title": "Retrieval",
+      "topic": "rag_core",
+      "char_count": 15049,
+      "chunk_count": 26,
+      "scrape_method": "markdown",
+      "scraped_at": "2026-12-15 04:46:27",
+      "summary": "Retrieval Large Language Models (LLMs) are powerful, but they have two key limitations: Finite context: they can\u2019t ingest entire corpora at once. Static knowledge: their training data is frozen at a point in time. Retrie"
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/deepagents/rag",
+      "html_url": "https://docs.langchain.com/oss/python/deepagents/rag",
+      "title": "Retrieval Augmented Generation (RAG) with Deep Agents",
+      "topic": "rag_core",
+      "char_count": 56469,
+      "chunk_count": 90,
+      "scrape_method": "markdown",
+      "scraped_at": "2026-12-15 04:46:22",
+      "summary": "Retrieval Augmented Generation (RAG) with Deep Agents RAG patterns for Deep Agents, including skills-guided retrieval, rubric grading, and a tutorial that indexes LangChain docs, offloads chunks to the filesystem, and de"
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/integrations/retrievers/index",
+      "html_url": "https://docs.langchain.com/oss/python/integrations/retrievers",
+      "title": "Retriever integrations",
+      "topic": "rag_core",
+      "char_count": 36409,
+      "chunk_count": 47,
+      "scrape_method": "markdown",
+      "scraped_at": "2026-12-15 04:47:23",
+      "summary": "Retriever integrations Integrate with retrievers using LangChain Python. A retriever(https://docs.langchain.com/oss/python/deepagents/retrieval.mdbuilding-blocks) is an interface that returns documents given an unstructu"
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/integrations/splitters/index",
+      "html_url": "https://docs.langchain.com/oss/python/integrations/splitters",
+      "title": "Text splitter integrations",
+      "topic": "chunking",
+      "char_count": 5175,
+      "chunk_count": 8,
+      "scrape_method": "markdown",
+      "scraped_at": "2026-12-15 04:47:26",
+      "summary": "Text splitter integrations Integrate with text splitters using LangChain. Text splitters break large docs into smaller chunks that will be retrievable individually and fit within model context window limit. There are sev"
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/integrations/vectorstores/index",
+      "html_url": "https://docs.langchain.com/oss/python/integrations/vectorstores",
+      "title": "Vector store integrations",
+      "topic": "vectorstores",
+      "char_count": 54026,
+      "chunk_count": 78,
+      "scrape_method": "markdown",
+      "scraped_at": "2026-12-15 04:47:41",
+      "summary": "Vector store integrations Integrate with vector stores using LangChain Python. Overview A vector stores embedded(https://docs.langchain.com/oss/python/integrations/embeddings.md) data and performs similarity search. Inte"
+    }
+  ],
+  "last_errors": []
+}
